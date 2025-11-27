@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Test</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+
+    body {
+      opacity: 0;
+      animation: fadeIn 0.7s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    header .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    header .login-btn {
+      background: none;
+      border: 1px solid #333;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 20px;
+      gap: 40px;
+    }
+
+    .hero-text {
+      max-width: 480px;
+    }
+
+    h1 {
+      font-size: 40px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 24px;
+    }
+
+    .cta {
+      padding: 14px 26px;
+      border: none;
+      background: #4a67ff;
+      color: white;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+
+    .hero-img {
+      width: 380px;
+      height: 260px;
+      background: #d1d9ff;
+      border-radius: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .hero-img {
+        width: 100%;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo" style="display:flex;align-items:center;gap:8px;">
+  <img src="logo.png" alt="Logo" style="height:32px;display:none;" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+  <span style="font-size:20px;font-weight:bold;">LOGO</span>
+</div>
+    <button class="login-btn">Войти</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Создай свой путь<br>к развитию</h1>
+      <p>Инструменты и решения, которые помогают расти быстрее.</p>
+      <button class="cta">Начать</button>
+    </div>
+
+    <div class="hero-img"></div>
+  </section>
+</body>
+</html>
